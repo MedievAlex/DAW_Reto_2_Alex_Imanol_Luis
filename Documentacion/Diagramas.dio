@@ -1,9 +1,12 @@
 <mxfile host="65bd71144e">
-    <diagram id="FHW8TG0VplfOW9iWV2nU" name="DIAGRAMA_E-R">
-        <mxGraphModel dx="675" dy="437" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <diagram id="FHW8TG0VplfOW9iWV2nU" name="Diagrama_ER">
+        <mxGraphModel dx="2430" dy="1573" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
+                <mxCell id="r1-G3Cm0LahesPOVE5Q6-335" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="700" width="1660" x="70" y="280" as="geometry"/>
+                </mxCell>
                 <mxCell id="r1-G3Cm0LahesPOVE5Q6-8" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="CATEGORÍA" vertex="1">
                     <mxGeometry height="70" width="240" x="80" y="320" as="geometry">
                         <mxRectangle height="30" width="110" x="400" y="160" as="alternateBounds"/>
@@ -825,7 +828,7 @@
                     <mxGeometry height="20" width="40" x="200" y="170" as="geometry"/>
                 </mxCell>
                 <mxCell id="r1-G3Cm0LahesPOVE5Q6-271" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;b&gt;DECIMAL(size,d):&lt;/b&gt;&lt;br&gt;&lt;i&gt;An exact fixed-point number. &lt;/i&gt;&lt;/span&gt;&lt;i&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;b&gt;size&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;b&gt; &lt;/b&gt;indicates the   total number of digits (max 65). &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;b&gt;d&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt; indicates the   number of digits after the decimal point (max &lt;br&gt;      30).&amp;nbsp;&lt;/span&gt;&lt;/i&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;i&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;The default value for &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;b&gt;size&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;is 10. The default value for &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;b&gt;d&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;b&gt; &lt;/b&gt;is 0.&lt;/span&gt;&lt;/i&gt;&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="120" width="240" x="40" y="160" as="geometry"/>
+                    <mxGeometry height="120" width="240" x="80" y="120" as="geometry"/>
                 </mxCell>
                 <mxCell id="r1-G3Cm0LahesPOVE5Q6-319" edge="1" parent="1" source="r1-G3Cm0LahesPOVE5Q6-298" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#006600;shadow=1;" target="r1-G3Cm0LahesPOVE5Q6-215">
                     <mxGeometry relative="1" as="geometry">
@@ -894,10 +897,10 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r1-G3Cm0LahesPOVE5Q6-301" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="1:N" vertex="1">
-                    <mxGeometry height="20" width="20" x="240" y="440" as="geometry"/>
+                    <mxGeometry height="20" width="20" x="360" y="120" as="geometry"/>
                 </mxCell>
                 <mxCell id="r1-G3Cm0LahesPOVE5Q6-302" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="N:1" vertex="1">
-                    <mxGeometry height="20" width="20" x="260" y="460" as="geometry"/>
+                    <mxGeometry height="20" width="20" x="380" y="140" as="geometry"/>
                 </mxCell>
                 <mxCell id="r1-G3Cm0LahesPOVE5Q6-303" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#CC6600;fontStyle=1" value="1:N" vertex="1">
                     <mxGeometry height="20" width="20" x="260" y="300" as="geometry"/>
