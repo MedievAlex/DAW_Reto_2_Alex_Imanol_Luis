@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="FHW8TG0VplfOW9iWV2nU" name="Diagrama_ER">
-        <mxGraphModel dx="827" dy="524" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1129" dy="912" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -893,12 +893,6 @@
                         </Array>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="r1-G3Cm0LahesPOVE5Q6-301" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="1:N" vertex="1">
-                    <mxGeometry height="20" width="20" x="40" y="40" as="geometry"/>
-                </mxCell>
-                <mxCell id="r1-G3Cm0LahesPOVE5Q6-302" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="N:1" vertex="1">
-                    <mxGeometry height="20" width="20" x="60" y="60" as="geometry"/>
-                </mxCell>
                 <mxCell id="r1-G3Cm0LahesPOVE5Q6-303" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#CC6600;fontStyle=1" value="1:N" vertex="1">
                     <mxGeometry height="20" width="20" x="260" y="130" as="geometry"/>
                 </mxCell>
@@ -928,6 +922,452 @@
                 </mxCell>
                 <mxCell id="r1-G3Cm0LahesPOVE5Q6-334" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#006600;textShadow=0;fontStyle=1" value="N:1" vertex="1">
                     <mxGeometry height="20" width="20" x="1230" y="450" as="geometry"/>
+                </mxCell>
+                <mxCell id="HMSA0tfkWWH5tASz9hT9-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#660066;textShadow=0;fontStyle=1" value="N:1" vertex="1">
+                    <mxGeometry height="20" width="20" x="1520" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="HMSA0tfkWWH5tASz9hT9-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#000099;textShadow=0;fontStyle=1" value="1:N" vertex="1">
+                    <mxGeometry height="20" width="20" x="540" y="550" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="57TVMs6VflzRbLa2GzKp" name="CASOS DE USO">
+        <mxGraphModel dx="939" dy="758" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="g1xI1mmQW4ZuIbqixZiY-0"/>
+                <mxCell id="g1xI1mmQW4ZuIbqixZiY-1" parent="g1xI1mmQW4ZuIbqixZiY-0"/>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-0" parent="g1xI1mmQW4ZuIbqixZiY-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="GESTOR&lt;br&gt;(Exclusivo del Banco de Alimentos)" vertex="1">
+                    <mxGeometry height="80" width="40" x="120" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-1" parent="g1xI1mmQW4ZuIbqixZiY-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="VOLUNTARIO" vertex="1">
+                    <mxGeometry height="80" width="40" x="120" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-2" parent="g1xI1mmQW4ZuIbqixZiY-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="EMPLEADO" vertex="1">
+                    <mxGeometry height="80" width="40" x="120" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-269" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="ENTIDAD" vertex="1">
+                    <mxGeometry height="40" width="120" x="240" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-270" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="USUARIOS" vertex="1">
+                    <mxGeometry height="40" width="120" x="240" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-271" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="PRODUCTOS" vertex="1">
+                    <mxGeometry height="40" width="120" x="360" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-272" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="CATEGORIA" vertex="1">
+                    <mxGeometry height="40" width="120" x="360" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-273" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="DONACION" vertex="1">
+                    <mxGeometry height="40" width="120" x="240" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-274" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="LINEA DONACION" vertex="1">
+                    <mxGeometry height="40" width="120" x="240" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-275" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="LOTE" vertex="1">
+                    <mxGeometry height="40" width="120" x="240" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-276" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="LINEA LOTE" vertex="1">
+                    <mxGeometry height="40" width="120" x="240" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-277" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="TURNO" vertex="1">
+                    <mxGeometry height="40" width="120" x="360" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-278" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="INSCRIPCION" vertex="1">
+                    <mxGeometry height="40" width="120" x="360" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-279" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="DONANTE" vertex="1">
+                    <mxGeometry height="40" width="120" x="360" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-280" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="COMPAÑIA" vertex="1">
+                    <mxGeometry height="40" width="120" x="480" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-281" parent="g1xI1mmQW4ZuIbqixZiY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="PUNTO RECOGIDA" vertex="1">
+                    <mxGeometry height="40" width="120" x="480" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-282" parent="g1xI1mmQW4ZuIbqixZiY-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ver turnos&lt;div&gt;Registrar donantes&lt;/div&gt;&lt;div&gt;Crear donaciones con lineas&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Ver productos&lt;/div&gt;&lt;div&gt;Ver punto recogida&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="240" x="640" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-283" parent="g1xI1mmQW4ZuIbqixZiY-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Gestionar las entidades&lt;div&gt;Usuarios de entidades&lt;/div&gt;&lt;div&gt;Ver productos y sus categorias&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="240" x="640" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="NG2iPM5YxmKImpJ8fuDx-284" parent="g1xI1mmQW4ZuIbqixZiY-1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Crear lotes con lineas&lt;/div&gt;&lt;div&gt;Ver crear y adjudicar turnos(inscripciones)&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;Ver compañias y sus puntos de recogida&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;Ver productos&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="240" x="640" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="dal0hq2l-RxGk4UKXjbk-8" parent="g1xI1mmQW4ZuIbqixZiY-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="NO REGISTRADO" vertex="1">
+                    <mxGeometry height="80" width="40" x="120" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="dal0hq2l-RxGk4UKXjbk-15" parent="g1xI1mmQW4ZuIbqixZiY-1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Ver entidades&lt;/div&gt;&lt;div&gt;Ver puntos de recogida&lt;/div&gt;&lt;div&gt;Ver productos a donar&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="240" x="640" y="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Diagrama_Casos_Uso_Gestor" id="QcRTT5uGDhBuc3sMg-KR">
+        <mxGraphModel dx="999" dy="806" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="HCam87WugZJkwaaSsY9M-0"/>
+                <mxCell id="HCam87WugZJkwaaSsY9M-1" parent="HCam87WugZJkwaaSsY9M-0"/>
+                <mxCell id="npVsbXMOSdopekRZ3nop-0" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-7">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="220"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="npVsbXMOSdopekRZ3nop-1" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-8">
+                    <mxGeometry relative="1" x="0.4559" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="260"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="npVsbXMOSdopekRZ3nop-2" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-9">
+                    <mxGeometry relative="1" x="-0.12" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="340"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="npVsbXMOSdopekRZ3nop-4" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-10">
+                    <mxGeometry relative="1" x="-0.1034" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="380"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="npVsbXMOSdopekRZ3nop-6" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-15">
+                    <mxGeometry relative="1" x="-0.0909" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="420"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="LOatb54LwuQMfxa5yVRX-0" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-11">
+                    <mxGeometry relative="1" x="-0.0732" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="500"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="LOatb54LwuQMfxa5yVRX-1" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-12">
+                    <mxGeometry relative="1" x="-0.0667" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="540"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="LOatb54LwuQMfxa5yVRX-2" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-14">
+                    <mxGeometry relative="1" x="-0.0566" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="620"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="LOatb54LwuQMfxa5yVRX-3" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-13">
+                    <mxGeometry relative="1" x="-0.0526" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="660"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="LOatb54LwuQMfxa5yVRX-4" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-17">
+                    <mxGeometry relative="1" x="-0.0435" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="780"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="LOatb54LwuQMfxa5yVRX-5" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-16">
+                    <mxGeometry relative="1" x="-0.0462" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="740"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-2" parent="HCam87WugZJkwaaSsY9M-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="&lt;b&gt;GESTOR&lt;/b&gt;&lt;br&gt;&lt;i&gt;(Exclusivo del Banco de Alimentos)&lt;/i&gt;" vertex="1">
+                    <mxGeometry height="80" width="40" x="120" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-5" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="&lt;b&gt;ENTIDAD&lt;/b&gt;&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); text-decoration-line: inherit;&quot;&gt;(CRUD)&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-6" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="&lt;b&gt;USUARIOS&lt;/b&gt; (CRUD)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-7" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="&lt;b&gt;PRODUCTOS&lt;/b&gt; (CRUD)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-8" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="&lt;b&gt;CATEGORIA &lt;/b&gt;(CRUD)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-9" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;DONACION&lt;/b&gt; (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-10" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;LINEA DONACION&lt;/b&gt; (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-11" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="&lt;b&gt;LOTE&lt;/b&gt; (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-12" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="&lt;b&gt;LINEA LOTE&lt;/b&gt; (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-13" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="&lt;b&gt;TURNO&lt;/b&gt; (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-14" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="&lt;b&gt;INSCRIPCION&lt;/b&gt; (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-15" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;DONANTE&lt;/b&gt; (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-16" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;COMPAÑIA&lt;/b&gt; (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="HCam87WugZJkwaaSsY9M-17" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;PUNTO RECOGIDA&lt;/b&gt; (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="760" as="geometry"/>
+                </mxCell>
+                <mxCell id="vHGb4qwPp5swysK4ZT07-1" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-5">
+                    <mxGeometry relative="1" x="-0.0621" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="100"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="vHGb4qwPp5swysK4ZT07-2" edge="1" parent="HCam87WugZJkwaaSsY9M-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="HCam87WugZJkwaaSsY9M-6">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="240"/>
+                            <mxPoint x="280" y="140"/>
+                        </Array>
+                        <mxPoint x="170" y="240" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Diagrama_Casos_Uso_Voluntario" id="R_KqoLqo-DoenvR5z1Kd">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-0"/>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-1" parent="2PTlGYIknHz14vKJuxxS-0"/>
+                <mxCell id="91POpXTJDLZDrEyxet7P-0" edge="1" parent="2PTlGYIknHz14vKJuxxS-1" source="2PTlGYIknHz14vKJuxxS-8" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="2PTlGYIknHz14vKJuxxS-10">
+                    <mxGeometry relative="1" x="-0.0435" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="400"/>
+                            <mxPoint x="280" y="100"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="91POpXTJDLZDrEyxet7P-1" edge="1" parent="2PTlGYIknHz14vKJuxxS-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="2PTlGYIknHz14vKJuxxS-11">
+                    <mxGeometry relative="1" x="-0.0476" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="400"/>
+                            <mxPoint x="280" y="140"/>
+                        </Array>
+                        <mxPoint x="160" y="400" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="91POpXTJDLZDrEyxet7P-2" edge="1" parent="2PTlGYIknHz14vKJuxxS-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="2PTlGYIknHz14vKJuxxS-12">
+                    <mxGeometry relative="1" x="-0.0588" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="400"/>
+                            <mxPoint x="280" y="220"/>
+                        </Array>
+                        <mxPoint x="160" y="400" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="91POpXTJDLZDrEyxet7P-3" edge="1" parent="2PTlGYIknHz14vKJuxxS-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="2PTlGYIknHz14vKJuxxS-14">
+                    <mxGeometry relative="1" x="-0.0909" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="400"/>
+                            <mxPoint x="280" y="340"/>
+                        </Array>
+                        <mxPoint x="160" y="400" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="91POpXTJDLZDrEyxet7P-4" edge="1" parent="2PTlGYIknHz14vKJuxxS-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="2PTlGYIknHz14vKJuxxS-15">
+                    <mxGeometry relative="1" x="-0.1111" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="400"/>
+                            <mxPoint x="280" y="380"/>
+                        </Array>
+                        <mxPoint x="160" y="400" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="91POpXTJDLZDrEyxet7P-5" edge="1" parent="2PTlGYIknHz14vKJuxxS-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="2PTlGYIknHz14vKJuxxS-20">
+                    <mxGeometry relative="1" x="-0.1111" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="400"/>
+                            <mxPoint x="280" y="420"/>
+                        </Array>
+                        <mxPoint x="160" y="400" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="91POpXTJDLZDrEyxet7P-6" edge="1" parent="2PTlGYIknHz14vKJuxxS-1" source="2PTlGYIknHz14vKJuxxS-8" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="2PTlGYIknHz14vKJuxxS-19">
+                    <mxGeometry relative="1" x="-0.0526" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="400"/>
+                            <mxPoint x="280" y="620"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="91POpXTJDLZDrEyxet7P-7" edge="1" parent="2PTlGYIknHz14vKJuxxS-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="2PTlGYIknHz14vKJuxxS-18">
+                    <mxGeometry relative="1" x="-0.0476" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="400"/>
+                            <mxPoint x="280" y="660"/>
+                        </Array>
+                        <mxPoint x="160" y="400" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="91POpXTJDLZDrEyxet7P-8" edge="1" parent="2PTlGYIknHz14vKJuxxS-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="2PTlGYIknHz14vKJuxxS-21">
+                    <mxGeometry relative="1" x="-0.04" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="400"/>
+                            <mxPoint x="280" y="740"/>
+                        </Array>
+                        <mxPoint x="160" y="400" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="91POpXTJDLZDrEyxet7P-9" edge="1" parent="2PTlGYIknHz14vKJuxxS-1" source="2PTlGYIknHz14vKJuxxS-8" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="2PTlGYIknHz14vKJuxxS-22">
+                    <mxGeometry relative="1" x="-0.037" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="400"/>
+                            <mxPoint x="280" y="780"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-8" parent="2PTlGYIknHz14vKJuxxS-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="&lt;b&gt;VOLUNTARIO&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="80" width="40" x="120" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-10" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="ENTIDAD (R&lt;span style=&quot;text-align: left;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left;&quot;&gt;1&lt;/sup&gt;)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-11" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="USUARIOS (R&lt;span style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left; background-color: transparent;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left; background-color: transparent;&quot;&gt;2&lt;/sup&gt;)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-12" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="PRODUCTOS (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-13" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="CATEGORIA" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-14" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="DONACION (CRUD)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-15" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="LINEA DONACION (CRUD)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-16" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="LOTE" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-17" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="LINEA LOTE" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-18" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="TURNO (R&lt;span style=&quot;text-align: left;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left;&quot;&gt;4&lt;/sup&gt;)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-19" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="INSCRIPCION (R&lt;span style=&quot;text-align: left;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left;&quot;&gt;3&lt;/sup&gt;)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-20" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="DONANTE (CRUD)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-21" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="COMPAÑIA (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-22" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="PUNTO RECOGIDA (R)" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="760" as="geometry"/>
+                </mxCell>
+                <mxCell id="2PTlGYIknHz14vKJuxxS-25" parent="2PTlGYIknHz14vKJuxxS-1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;*&lt;sup&gt;1&lt;/sup&gt; Solo la ENTIDAD a la que pertenece.&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;*&lt;/span&gt;&lt;sup style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;2&lt;/sup&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 10px;&quot;&gt;&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Solo su propio perfil de USUARIO.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;br style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;*&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;3&lt;/sup&gt;&lt;span style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); font-size: 10px;&quot;&gt;&amp;nbsp;&amp;nbsp;&lt;/span&gt;Solo sus INSCRIPCIONES.&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;br style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;*&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;4&lt;/sup&gt;&lt;span style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); font-size: 10px;&quot;&gt;&amp;nbsp;&amp;nbsp;&lt;/span&gt;Solo sus TURNOS.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="320" x="640" y="80" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Diagrama_Casos_Uso_Empleado" id="J0pW043FyCAnBPsz3abn">
+        <mxGraphModel dx="999" dy="806" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-0"/>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-1" parent="q7kMfUXi2_MdqXhzPTJx-0"/>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-3" parent="q7kMfUXi2_MdqXhzPTJx-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="EMPLEADO" vertex="1">
+                    <mxGeometry height="80" width="40" x="120" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-4" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="ENTIDAD ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-5" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="USUARIOS ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-6" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;" value="PRODUCTOS ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-7" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;" value="CATEGORIA ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-8" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="DONACION ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-9" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="LINEA DONACION ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-10" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;" value="LOTE ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-11" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;" value="LINEA LOTE ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-12" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;" value="TURNO ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-13" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;" value="INSCRIPCION ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-14" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="DONANTE ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-15" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="COMPAÑIA ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-16" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="PUNTO RECOGIDA ()" vertex="1">
+                    <mxGeometry height="40" width="280" x="320" y="760" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-17" parent="q7kMfUXi2_MdqXhzPTJx-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ver turnos&lt;div&gt;Registrar donantes&lt;/div&gt;&lt;div&gt;Crear donaciones con lineas&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Ver productos&lt;/div&gt;&lt;div&gt;Ver punto recogida&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="240" x="640" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-18" parent="q7kMfUXi2_MdqXhzPTJx-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Gestionar las entidades&lt;div&gt;Usuarios de entidades&lt;/div&gt;&lt;div&gt;Ver productos y sus categorias&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;Ver las donaciones&lt;/div&gt;&lt;div&gt;Ver los lotes&lt;/div&gt;&lt;div&gt;Ver donantes&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="240" x="640" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-19" parent="q7kMfUXi2_MdqXhzPTJx-1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Crear lotes con lineas&lt;/div&gt;&lt;div&gt;Ver crear y adjudicar turnos(inscripciones)&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;Ver compañias y sus puntos de recogida&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;Ver productos&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="240" x="640" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-21" parent="q7kMfUXi2_MdqXhzPTJx-1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Ver entidades&lt;/div&gt;&lt;div&gt;Ver puntos de recogida&lt;/div&gt;&lt;div&gt;Ver productos a donar&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="240" x="640" y="40" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
