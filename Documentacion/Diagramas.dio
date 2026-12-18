@@ -1126,7 +1126,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="Diagrama_Casos_Uso_Encargado" id="J0pW043FyCAnBPsz3abn">
-        <mxGraphModel dx="1129" dy="912" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="999" dy="806" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="q7kMfUXi2_MdqXhzPTJx-0"/>
                 <mxCell id="q7kMfUXi2_MdqXhzPTJx-1" parent="q7kMfUXi2_MdqXhzPTJx-0"/>
@@ -1136,13 +1136,13 @@
                 <mxCell id="q7kMfUXi2_MdqXhzPTJx-3" parent="q7kMfUXi2_MdqXhzPTJx-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=2;" value="&lt;b&gt;ENCARGADO&lt;/b&gt;" vertex="1">
                     <mxGeometry height="80" width="40" x="120" y="440" as="geometry"/>
                 </mxCell>
-                <mxCell id="q7kMfUXi2_MdqXhzPTJx-4" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="ENTIDAD (R*1)" vertex="1">
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-4" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="&lt;b&gt;ENTIDAD &lt;/b&gt;(R*1)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="80" as="geometry"/>
                 </mxCell>
-                <mxCell id="q7kMfUXi2_MdqXhzPTJx-5" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="USUARIOS (R*2)" vertex="1">
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-5" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="&lt;b&gt;USUARIOS &lt;/b&gt;(R*2)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="120" as="geometry"/>
                 </mxCell>
-                <mxCell id="q7kMfUXi2_MdqXhzPTJx-6" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="PRODUCTOS (R)" vertex="1">
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-6" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="&lt;b&gt;PRODUCTOS&lt;/b&gt; (R)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="200" as="geometry"/>
                 </mxCell>
                 <mxCell id="q7kMfUXi2_MdqXhzPTJx-7" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;shadow=1;" value="CATEGORIA" vertex="1">
@@ -1154,25 +1154,25 @@
                 <mxCell id="q7kMfUXi2_MdqXhzPTJx-9" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;shadow=1;" value="LINEA DONACION" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="360" as="geometry"/>
                 </mxCell>
-                <mxCell id="q7kMfUXi2_MdqXhzPTJx-10" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="LOTE (CRUD)" vertex="1">
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-10" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="&lt;b&gt;LOTE &lt;/b&gt;(CRUD)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="480" as="geometry"/>
                 </mxCell>
-                <mxCell id="q7kMfUXi2_MdqXhzPTJx-11" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="LINEA LOTE (CRUD)" vertex="1">
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-11" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="&lt;b&gt;LINEA LOTE&lt;/b&gt; (CRUD)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="520" as="geometry"/>
                 </mxCell>
-                <mxCell id="q7kMfUXi2_MdqXhzPTJx-12" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="TURNO (CRUD)" vertex="1">
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-12" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="&lt;b&gt;TURNO &lt;/b&gt;(CRUD)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="640" as="geometry"/>
                 </mxCell>
-                <mxCell id="q7kMfUXi2_MdqXhzPTJx-13" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="INSCRIPCION (CRUD)" vertex="1">
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-13" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="&lt;b&gt;INSCRIPCION&lt;/b&gt; (CRUD)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="600" as="geometry"/>
                 </mxCell>
                 <mxCell id="q7kMfUXi2_MdqXhzPTJx-14" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;shadow=1;" value="DONANTE" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="400" as="geometry"/>
                 </mxCell>
-                <mxCell id="q7kMfUXi2_MdqXhzPTJx-15" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="COMPAÑIA (R)" vertex="1">
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-15" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;COMPAÑIA&lt;/b&gt; (CRUD)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="720" as="geometry"/>
                 </mxCell>
-                <mxCell id="q7kMfUXi2_MdqXhzPTJx-16" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="PUNTO RECOGIDA (R)" vertex="1">
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-16" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;PUNTO RECOGIDA&lt;/b&gt; (CRUD)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="760" as="geometry"/>
                 </mxCell>
                 <mxCell id="z05O-WJ6BvXulLYMeKG1-0" edge="1" parent="q7kMfUXi2_MdqXhzPTJx-1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="q7kMfUXi2_MdqXhzPTJx-16">
@@ -1263,7 +1263,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="Diagrama_Casos_Uso_Voluntario" id="R_KqoLqo-DoenvR5z1Kd">
-        <mxGraphModel dx="1343" dy="1084" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="999" dy="806" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="2PTlGYIknHz14vKJuxxS-0"/>
                 <mxCell id="2PTlGYIknHz14vKJuxxS-1" parent="2PTlGYIknHz14vKJuxxS-0"/>
@@ -1363,22 +1363,22 @@
                 <mxCell id="2PTlGYIknHz14vKJuxxS-8" parent="2PTlGYIknHz14vKJuxxS-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=2;" value="&lt;b&gt;VOLUNTARIO&lt;/b&gt;" vertex="1">
                     <mxGeometry height="80" width="40" x="120" y="440" as="geometry"/>
                 </mxCell>
-                <mxCell id="2PTlGYIknHz14vKJuxxS-10" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="ENTIDAD (R&lt;span style=&quot;text-align: left;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left;&quot;&gt;1&lt;/sup&gt;)" vertex="1">
+                <mxCell id="2PTlGYIknHz14vKJuxxS-10" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="&lt;b&gt;ENTIDAD &lt;/b&gt;(R&lt;span style=&quot;text-align: left;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left;&quot;&gt;1&lt;/sup&gt;)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="80" as="geometry"/>
                 </mxCell>
-                <mxCell id="2PTlGYIknHz14vKJuxxS-11" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="USUARIOS (R&lt;span style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left; background-color: transparent;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left; background-color: transparent;&quot;&gt;2&lt;/sup&gt;)" vertex="1">
+                <mxCell id="2PTlGYIknHz14vKJuxxS-11" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;shadow=1;" value="&lt;b&gt;USUARIOS &lt;/b&gt;(R&lt;span style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left; background-color: transparent;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left; background-color: transparent;&quot;&gt;2&lt;/sup&gt;)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="120" as="geometry"/>
                 </mxCell>
-                <mxCell id="2PTlGYIknHz14vKJuxxS-12" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="PRODUCTOS (R)" vertex="1">
+                <mxCell id="2PTlGYIknHz14vKJuxxS-12" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;shadow=1;" value="&lt;b&gt;PRODUCTOS &lt;/b&gt;(R)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="200" as="geometry"/>
                 </mxCell>
                 <mxCell id="2PTlGYIknHz14vKJuxxS-13" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;strokeColor=#666666;shadow=1;gradientColor=#b3b3b3;" value="CATEGORIA" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="240" as="geometry"/>
                 </mxCell>
-                <mxCell id="2PTlGYIknHz14vKJuxxS-14" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="DONACION (CRUD)" vertex="1">
+                <mxCell id="2PTlGYIknHz14vKJuxxS-14" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;DONACION&lt;/b&gt; (CRUD)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="320" as="geometry"/>
                 </mxCell>
-                <mxCell id="2PTlGYIknHz14vKJuxxS-15" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="LINEA DONACION (CRUD)" vertex="1">
+                <mxCell id="2PTlGYIknHz14vKJuxxS-15" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;LINEA DONACION &lt;/b&gt;(CRUD)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="360" as="geometry"/>
                 </mxCell>
                 <mxCell id="2PTlGYIknHz14vKJuxxS-16" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;shadow=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;" value="LOTE" vertex="1">
@@ -1387,19 +1387,19 @@
                 <mxCell id="2PTlGYIknHz14vKJuxxS-17" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;shadow=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;" value="LINEA LOTE" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="520" as="geometry"/>
                 </mxCell>
-                <mxCell id="2PTlGYIknHz14vKJuxxS-18" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="TURNO (R&lt;span style=&quot;text-align: left;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left;&quot;&gt;4&lt;/sup&gt;)" vertex="1">
+                <mxCell id="2PTlGYIknHz14vKJuxxS-18" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="&lt;b&gt;TURNO &lt;/b&gt;(R&lt;span style=&quot;text-align: left;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left;&quot;&gt;4&lt;/sup&gt;)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="640" as="geometry"/>
                 </mxCell>
-                <mxCell id="2PTlGYIknHz14vKJuxxS-19" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="INSCRIPCION (R&lt;span style=&quot;text-align: left;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left;&quot;&gt;3&lt;/sup&gt;)" vertex="1">
+                <mxCell id="2PTlGYIknHz14vKJuxxS-19" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;shadow=1;" value="&lt;b&gt;INSCRIPCION &lt;/b&gt;(R&lt;span style=&quot;text-align: left;&quot;&gt;*&lt;/span&gt;&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); text-align: left;&quot;&gt;3&lt;/sup&gt;)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="600" as="geometry"/>
                 </mxCell>
-                <mxCell id="2PTlGYIknHz14vKJuxxS-20" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="DONANTE (CRUD)" vertex="1">
+                <mxCell id="2PTlGYIknHz14vKJuxxS-20" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;DONANTE&lt;/b&gt; (CRUD)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="400" as="geometry"/>
                 </mxCell>
-                <mxCell id="2PTlGYIknHz14vKJuxxS-21" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="COMPAÑIA (R)" vertex="1">
+                <mxCell id="2PTlGYIknHz14vKJuxxS-21" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;COMPAÑIA &lt;/b&gt;(R)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="720" as="geometry"/>
                 </mxCell>
-                <mxCell id="2PTlGYIknHz14vKJuxxS-22" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="PUNTO RECOGIDA (R)" vertex="1">
+                <mxCell id="2PTlGYIknHz14vKJuxxS-22" parent="2PTlGYIknHz14vKJuxxS-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;PUNTO RECOGIDA&lt;/b&gt; (R)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="760" as="geometry"/>
                 </mxCell>
                 <mxCell id="2PTlGYIknHz14vKJuxxS-25" parent="2PTlGYIknHz14vKJuxxS-1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;*&lt;sup&gt;1&lt;/sup&gt; Solo la ENTIDAD a la que pertenece.&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;*&lt;/span&gt;&lt;sup style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;2&lt;/sup&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 10px;&quot;&gt;&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Solo su propio perfil de USUARIO.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;br style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;*&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;3&lt;/sup&gt;&lt;span style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); font-size: 10px;&quot;&gt;&amp;nbsp;&amp;nbsp;&lt;/span&gt;Solo sus INSCRIPCIONES.&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;br style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;*&lt;sup style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245);&quot;&gt;4&lt;/sup&gt;&lt;span style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(245, 245, 245); font-size: 10px;&quot;&gt;&amp;nbsp;&amp;nbsp;&lt;/span&gt;Solo sus TURNOS.&lt;/div&gt;" vertex="1">
