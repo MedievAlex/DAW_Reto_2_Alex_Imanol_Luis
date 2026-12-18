@@ -1,0 +1,5 @@
+- Quien crea las COMPAÑIAS:
+	a) Los USUARIOS gestores de el banco de alimentos para que gestionen con quién colaboran.
+	b) Los USUARIOS encargados de las ENTIDADES para gestionar donde tienen los PUNTOS DE RECOGIDA.
+
+- Diagramas de casos de uso, si valen tal y como están hechos y si es necesario hacer el del público.

@@ -1098,7 +1098,7 @@
                 <mxCell id="HCam87WugZJkwaaSsY9M-15" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;DONANTE&lt;/b&gt; (R)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="400" as="geometry"/>
                 </mxCell>
-                <mxCell id="HCam87WugZJkwaaSsY9M-16" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;COMPAÑIA&lt;/b&gt; (R)" vertex="1">
+                <mxCell id="HCam87WugZJkwaaSsY9M-16" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;COMPAÑIA&lt;/b&gt; (CRUD)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="720" as="geometry"/>
                 </mxCell>
                 <mxCell id="HCam87WugZJkwaaSsY9M-17" parent="HCam87WugZJkwaaSsY9M-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;PUNTO RECOGIDA&lt;/b&gt; (R)" vertex="1">
@@ -1169,7 +1169,7 @@
                 <mxCell id="q7kMfUXi2_MdqXhzPTJx-14" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;shadow=1;" value="DONANTE" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="400" as="geometry"/>
                 </mxCell>
-                <mxCell id="q7kMfUXi2_MdqXhzPTJx-15" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;COMPAÑIA&lt;/b&gt; (CRUD)" vertex="1">
+                <mxCell id="q7kMfUXi2_MdqXhzPTJx-15" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;COMPAÑIA&lt;/b&gt; (R)" vertex="1">
                     <mxGeometry height="40" width="280" x="320" y="720" as="geometry"/>
                 </mxCell>
                 <mxCell id="q7kMfUXi2_MdqXhzPTJx-16" parent="q7kMfUXi2_MdqXhzPTJx-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;shadow=1;" value="&lt;b&gt;PUNTO RECOGIDA&lt;/b&gt; (CRUD)" vertex="1">
